@@ -22,7 +22,7 @@ public class AlarmDisplayActivity extends Activity {
         box.addView(msg,new LinearLayout.LayoutParams(-1,-2));
         if(data.twoLines && !data.line2.trim().isEmpty()){TextView sub=new TextView(this);sub.setText(data.line2);sub.setTextColor(data.color);sub.setTextSize(20);sub.setSingleLine(true);sub.setEllipsize(android.text.TextUtils.TruncateAt.MARQUEE);sub.setMarqueeRepeatLimit(-1);sub.setSelected(true);sub.setGravity(Gravity.CENTER);box.addView(sub,new LinearLayout.LayoutParams(-1,-2));}
         TextView q=new TextView(this); q.setTextColor(Color.WHITE);q.setTextSize(28);q.setGravity(Gravity.CENTER);q.setPadding(0,45,0,15);
-        Random r=new Random(); int a=r.nextInt(8)+2, b=r.nextInt(8)+2; answer=a+b; q.setText(a+" + "+b+" = ?");
+        Random r=new Random(); int a=r.nextInt(8)+2, segundo=r.nextInt(8)+2; answer=a+segundo; q.setText(a+" + "+segundo+" = ?");
         box.addView(q);
         EditText input=new EditText(this);input.setTextColor(Color.WHITE);input.setHintTextColor(0xffaaaaaa);input.setHint("Resultado");input.setInputType(2);box.addView(input);
         Button close=new Button(this);close.setText("RESOLVER Y CERRAR");box.addView(close);
